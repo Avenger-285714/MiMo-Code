@@ -117,7 +117,7 @@
     "@lydell/node-pty": "catalog:",
     "@mimo-ai/plugin": "workspace:*",
     "@mimo-ai/sdk": "workspace:*",
-    "@modelcontextprotocol/sdk": "1.27.1",
+    "@modelcontextprotocol/sdk": "1.32.0",
     "@npmcli/arborist": "9.4.0",
     "@npmcli/config": "10.8.1",
     "@octokit/graphql": "9.0.2",
